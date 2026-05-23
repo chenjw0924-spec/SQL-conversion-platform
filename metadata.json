@@ -1,0 +1,6 @@
+{
+  "name": "SQL 跨方言智能转换平台",
+  "description": "支持 SQL Server, Oracle, MySQL, 达梦(DM)等多源数据库 SQL 的双向、任意智能快速转换，具备源方言自动识别、高级语法解析与高危语法警告提示。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
